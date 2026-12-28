@@ -1,3 +1,13 @@
+---
+id: 06-coded-cinematics
+title: Coded cinematics
+category: cinema
+branches: [cinema-prompts]
+tags: [slow motion, zoom, coded shots]
+accounts: [pragmaticcoder.ai]
+sources: [DhO3IlYB45N, DhOhGOXhWfa]
+free_stack: true
+---
 # 06 — Coded cinematics (reels 13 and 14)
 
 Source: reels 13 and 14, https://www.instagram.com/reel/DhO3IlYB45N/ and https://www.instagram.com/reel/DhOhGOXhWfa/

@@ -1,3 +1,13 @@
+---
+id: 09-speedy-coded-explainers
+title: Coded explainers from one folder
+category: cinema
+branches: [cinema-prompts, framework-prompts, creative-ux]
+tags: [explainer, script, code animation]
+accounts: [speedy_devv]
+sources: [speedy reels]
+free_stack: true
+---
 # 09 — Coded explainers from one folder (@speedy_devv)
 
 Sources: @speedy_devv reels 7, 8, 19, 21, 28, 35, 36, 37, 39, 40, 41, 43.

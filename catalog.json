@@ -1,0 +1,497 @@
+{
+  "repo": "Gio300/Cinema-Prompting",
+  "how_to_query": "Match the user's request to category, tags or branches. Open only the matching paths. Do not scan every file.",
+  "categories": {
+    "cinema": "Cinematic look, coded shots, explainers, reels, walkthroughs",
+    "gameplay": "Gameplay feel, game stack, performance, building and playtesting a game",
+    "frameworks": "How to prompt, agent setup, memory, limits, launch checks, feedback loops",
+    "creative-ux": "Creative techniques and UI",
+    "tools": "Free and open-source tools",
+    "masters": "Ready-to-paste master prompts",
+    "index": "Grouped vocabulary"
+  },
+  "items": [
+    {
+      "id": "01-free-game-stack",
+      "title": "The free open-source game stack",
+      "category": "gameplay",
+      "branches": [
+        "gameplay-prompts",
+        "tools-and-resources"
+      ],
+      "tags": [
+        "game stack",
+        "open source",
+        "build loop"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "DhejM7UOCcK"
+      ],
+      "free_stack": true,
+      "path": "prompts/01-free-game-stack.md"
+    },
+    {
+      "id": "02-gameplay-twelve-words",
+      "title": "Twelve gameplay words",
+      "category": "gameplay",
+      "branches": [
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "gameplay",
+        "motion",
+        "physics",
+        "controls"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "DheB-GGBhAv"
+      ],
+      "free_stack": true,
+      "path": "prompts/02-gameplay-twelve-words.md"
+    },
+    {
+      "id": "03-cinematic-twelve-words",
+      "title": "Twelve cinematic look words",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts"
+      ],
+      "tags": [
+        "cinematic",
+        "lighting",
+        "materials"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "Dhbq3LBhlUg"
+      ],
+      "free_stack": true,
+      "path": "prompts/03-cinematic-twelve-words.md"
+    },
+    {
+      "id": "04-free-creative-techniques",
+      "title": "Free creative techniques",
+      "category": "creative-ux",
+      "branches": [
+        "creative-ux"
+      ],
+      "tags": [
+        "sprites",
+        "previews",
+        "explainers"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "DhBeKCZP8ZS"
+      ],
+      "free_stack": true,
+      "path": "prompts/04-free-creative-techniques.md"
+    },
+    {
+      "id": "05-prompt-frameworks",
+      "title": "Prompt frameworks and agent workflows",
+      "category": "frameworks",
+      "branches": [
+        "framework-prompts"
+      ],
+      "tags": [
+        "workflow",
+        "agents",
+        "loop"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "several"
+      ],
+      "free_stack": true,
+      "path": "prompts/05-prompt-frameworks-and-workflows.md"
+    },
+    {
+      "id": "06-coded-cinematics",
+      "title": "Coded cinematics",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts"
+      ],
+      "tags": [
+        "slow motion",
+        "zoom",
+        "coded shots"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "DhO3IlYB45N",
+        "DhOhGOXhWfa"
+      ],
+      "free_stack": true,
+      "path": "prompts/06-coded-cinematics.md"
+    },
+    {
+      "id": "07-words-by-category",
+      "title": "Prompting words by category",
+      "category": "index",
+      "branches": [
+        "gameplay-prompts",
+        "creative-ux"
+      ],
+      "tags": [
+        "vocabulary",
+        "categories"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai",
+        "speedy_devv"
+      ],
+      "sources": [
+        "kept reels"
+      ],
+      "free_stack": true,
+      "path": "prompts/07-words-by-category.md"
+    },
+    {
+      "id": "08-master-prompts",
+      "title": "Master prompts for DELETE — Agent Wars",
+      "category": "masters",
+      "branches": [
+        "cinema-prompts",
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "master prompt",
+        "agent wars",
+        "vr"
+      ],
+      "accounts": [
+        "pragmaticcoder.ai"
+      ],
+      "sources": [
+        "kept reels"
+      ],
+      "free_stack": true,
+      "path": "prompts/08-agent-wars-master-prompts.md"
+    },
+    {
+      "id": "09-speedy-coded-explainers",
+      "title": "Coded explainers from one folder",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "framework-prompts",
+        "creative-ux"
+      ],
+      "tags": [
+        "explainer",
+        "script",
+        "code animation"
+      ],
+      "accounts": [
+        "speedy_devv"
+      ],
+      "sources": [
+        "speedy reels"
+      ],
+      "free_stack": true,
+      "path": "prompts/09-speedy-coded-explainers.md"
+    },
+    {
+      "id": "10-speedy-reference-retention",
+      "title": "Reference inputs and retention rewrites",
+      "category": "frameworks",
+      "branches": [
+        "framework-prompts"
+      ],
+      "tags": [
+        "keyframes",
+        "transcript",
+        "retention"
+      ],
+      "accounts": [
+        "speedy_devv"
+      ],
+      "sources": [
+        "speedy reels 12",
+        "25"
+      ],
+      "free_stack": true,
+      "path": "prompts/10-speedy-reference-and-retention.md"
+    },
+    {
+      "id": "11-speedy-feedback-loops",
+      "title": "Feedback loops",
+      "category": "frameworks",
+      "branches": [
+        "framework-prompts",
+        "gameplay-prompts",
+        "creative-ux"
+      ],
+      "tags": [
+        "complaints",
+        "questions",
+        "feedback"
+      ],
+      "accounts": [
+        "speedy_devv"
+      ],
+      "sources": [
+        "speedy reels"
+      ],
+      "free_stack": true,
+      "path": "prompts/11-speedy-feedback-loops.md"
+    },
+    {
+      "id": "12-speedy-blender-walkthrough",
+      "title": "Floor plan to Blender walkthrough",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "tools-and-resources"
+      ],
+      "tags": [
+        "blender",
+        "camera path",
+        "walkthrough"
+      ],
+      "accounts": [
+        "speedy_devv"
+      ],
+      "sources": [
+        "DhRQ0zFBjm5"
+      ],
+      "free_stack": true,
+      "path": "prompts/12-speedy-blender-walkthrough.md"
+    },
+    {
+      "id": "adilet-agent-setup-and-memory",
+      "title": "Agent setup, memory, answer style, and usage limits",
+      "category": "frameworks",
+      "branches": [
+        "framework-prompts"
+      ],
+      "tags": [
+        "skills",
+        "memory",
+        "planning",
+        "review",
+        "answer first",
+        "context",
+        "limits"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "DeEiGKKIKqB",
+        "DeJr2zFIDFG",
+        "DhSwBWNCHHX",
+        "DhU0NFYETNn",
+        "DhYcPrbEf6t"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-agent-setup-and-memory.md"
+    },
+    {
+      "id": "adilet-coded-reel-skill",
+      "title": "One line to a coded reel",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "creative-ux",
+        "framework-prompts"
+      ],
+      "tags": [
+        "reels",
+        "skill folder",
+        "script",
+        "voice",
+        "captions",
+        "self check",
+        "code animation"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "De4byPBoLWT",
+        "De6BhOXo0s3",
+        "De6cx6MRxbZ",
+        "De8yh94R0SZ",
+        "De9RuthIkyL",
+        "De_3hwXIBYi",
+        "DfKEQRUoIyd",
+        "Dg7KSA8IES4"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-coded-reel-skill.md"
+    },
+    {
+      "id": "adilet-game-build-and-playtest",
+      "title": "One-paste browser game build, AI playtest, and content from gameplay",
+      "category": "gameplay",
+      "branches": [
+        "gameplay-prompts",
+        "framework-prompts",
+        "creative-ux"
+      ],
+      "tags": [
+        "game build",
+        "three.js",
+        "playtest",
+        "recording",
+        "trailers",
+        "content plan"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "Dg9NXseIY0g"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-game-build-and-playtest.md"
+    },
+    {
+      "id": "adilet-game-look-words",
+      "title": "Game look words for city, jet, shooter and car scenes",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "realistic",
+        "pbr",
+        "lighting",
+        "particles",
+        "city",
+        "aircraft",
+        "shooter",
+        "cars"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "DhZ-atpKWaC",
+        "Dha4nHfovpc",
+        "DhdgpgMxtRl",
+        "Dhdyt03KvQv"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-game-look-words.md"
+    },
+    {
+      "id": "adilet-launch-checks",
+      "title": "Launch checks for cost, legal basics, and pre-launch prep",
+      "category": "frameworks",
+      "branches": [
+        "framework-prompts"
+      ],
+      "tags": [
+        "launch",
+        "cost",
+        "legal checklist",
+        "accessibility",
+        "security",
+        "competitors"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "Ddi5_OkoiDa",
+        "DdyqycEINNe",
+        "DeuAHM9oODw"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-launch-checks.md"
+    },
+    {
+      "id": "adilet-performance-twelve-words",
+      "title": "Twelve performance words for a lagging 3D game",
+      "category": "gameplay",
+      "branches": [
+        "gameplay-prompts",
+        "cinema-prompts"
+      ],
+      "tags": [
+        "performance",
+        "fps",
+        "lag",
+        "culling",
+        "lod",
+        "three.js",
+        "quest"
+      ],
+      "accounts": [
+        "miftahul_islam_efaz"
+      ],
+      "sources": [
+        "DhfQSeLOUiq"
+      ],
+      "free_stack": true,
+      "path": "prompts/adilet-performance-twelve-words.md"
+    },
+    {
+      "id": "adilet-free-tools",
+      "title": "Free tools and resources from @adilet.fndr",
+      "category": "tools",
+      "branches": [
+        "tools-and-resources"
+      ],
+      "tags": [
+        "github skills",
+        "open source",
+        "voice assistant",
+        "courses"
+      ],
+      "accounts": [
+        "adilet.fndr"
+      ],
+      "sources": [
+        "DhSwBWNCHHX",
+        "DeEiGKKIKqB",
+        "DeJr2zFIDFG",
+        "Dg9m87nIzAg",
+        "DhU0NFYETNn"
+      ],
+      "free_stack": true,
+      "path": "tools/adilet-free-tools.md"
+    },
+    {
+      "id": "speedy-free-tools",
+      "title": "Free tools and resources from @speedy_devv",
+      "category": "tools",
+      "branches": [
+        "tools-and-resources"
+      ],
+      "tags": [
+        "blender",
+        "ffmpeg",
+        "whisper",
+        "free tools"
+      ],
+      "accounts": [
+        "speedy_devv"
+      ],
+      "sources": [
+        "speedy reels"
+      ],
+      "free_stack": true,
+      "path": "tools/speedy-free-tools.md"
+    }
+  ]
+}

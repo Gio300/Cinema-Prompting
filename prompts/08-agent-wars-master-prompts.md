@@ -1,3 +1,13 @@
+---
+id: 08-master-prompts
+title: Master prompts for DELETE — Agent Wars
+category: masters
+branches: [cinema-prompts, gameplay-prompts]
+tags: [master prompt, agent wars, vr]
+accounts: [pragmaticcoder.ai]
+sources: [kept reels]
+free_stack: true
+---
 # 08 — Master prompts for DELETE — Agent Wars
 
 Copy one of these into the build assistant. All assume the free/open-source stack.
