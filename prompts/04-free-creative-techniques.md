@@ -1,3 +1,13 @@
+---
+id: 04-free-creative-techniques
+title: Free creative techniques
+category: creative-ux
+branches: [creative-ux]
+tags: [sprites, previews, explainers]
+accounts: [pragmaticcoder.ai]
+sources: [DhBeKCZP8ZS]
+free_stack: true
+---
 # 04 — Five free creative skills, as techniques (reel 21)
 
 Source: reel 21, https://www.instagram.com/reel/DhBeKCZP8ZS/

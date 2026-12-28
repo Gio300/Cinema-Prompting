@@ -1,3 +1,13 @@
+---
+id: 03-cinematic-twelve-words
+title: Twelve cinematic look words
+category: cinema
+branches: [cinema-prompts]
+tags: [cinematic, lighting, materials]
+accounts: [pragmaticcoder.ai]
+sources: [Dhbq3LBhlUg]
+free_stack: true
+---
 # 03 — Twelve cinematic look words (reel 3, the city street reel)
 
 Source: reel 3, https://www.instagram.com/reel/Dhbq3LBhlUg/

@@ -1,3 +1,14 @@
+---
+id: speedy-free-tools
+title: Free tools and resources from @speedy_devv
+category: tools
+branches: [tools-and-resources]
+tags: [blender, ffmpeg, whisper, free tools]
+accounts: [speedy_devv]
+sources: [speedy reels]
+free_stack: true
+---
+
 # Free tools and resources (@speedy_devv)
 
 Only free / open-source items, or free techniques that run on them. Paid services seen in the reels are listed at the bottom as excluded.

@@ -73,6 +73,8 @@ Prompting words and techniques are drawn from the public reels of @pragmaticcode
 | [creative-ux](https://github.com/Gio300/Cinema-Prompting/tree/creative-ux) | Creative techniques, explainer visuals, UI/UX words, hooks |
 | [tools-and-resources](https://github.com/Gio300/Cinema-Prompting/tree/tools-and-resources) | Free and open-source tools and resources |
 
+Start with [INDEX.md](INDEX.md) or [catalog.json](catalog.json). Topic branches hold only the files for that job, plus INDEX.md and catalog.json.
+
 ## Added from @speedy_devv
 
 | File | What it holds | Source reels |
@@ -84,3 +86,21 @@ Prompting words and techniques are drawn from the public reels of @pragmaticcode
 | [tools/speedy-free-tools.md](tools/speedy-free-tools.md) | Free tools: Blender, FFmpeg, local Whisper, Canvas/Three.js, MediaRecorder, Web Speech, Piper, Crawl4AI; excluded paid items | 12, 15, 26, 43 |
 
 **@speedy_devv filter result:** 44 reels reviewed. **25 kept**, **19 dropped** (explainers and news with no prompting skill, a hacking roundup, paid services). See the @speedy_devv section in [sources.md](sources.md).
+
+## Added from @adilet.fndr
+
+| File | What it holds | Source |
+|---|---|---|
+| [INDEX.md](INDEX.md) | Start here. Pick a job, open only the matching files | all |
+| [catalog.json](catalog.json) | Machine-readable catalog for bots: id, category, tags, branches, path | all |
+| [prompts/adilet-performance-twelve-words.md](prompts/adilet-performance-twelve-words.md) | 12 performance words instead of "fix the lag" | @miftahul_islam_efaz reel DhfQSeLOUiq |
+| [prompts/adilet-game-look-words.md](prompts/adilet-game-look-words.md) | City, jet, shooter and car look words | DhZ-atpKWaC, Dha4nHfovpc, DhdgpgMxtRl, Dhdyt03KvQv |
+| [prompts/adilet-game-build-and-playtest.md](prompts/adilet-game-build-and-playtest.md) | One-paste Three.js game build, AI playtest, content from the recording | Dg9NXseIY0g |
+| [prompts/adilet-coded-reel-skill.md](prompts/adilet-coded-reel-skill.md) | One line → script, voice, code animation, captions, self-check, render | coded-reel skill reels |
+| [prompts/adilet-agent-setup-and-memory.md](prompts/adilet-agent-setup-and-memory.md) | Setup skills, memory between sessions, usage-limit habits, course order | DeEiGKKIKqB, DeJr2zFIDFG, DhYcPrbEf6t, DhU0NFYETNn |
+| [prompts/adilet-launch-checks.md](prompts/adilet-launch-checks.md) | Cost traps, legal checklist, pre-launch prep | Ddi5_OkoiDa, DdyqycEINNe, DeuAHM9oODw |
+| [tools/adilet-free-tools.md](tools/adilet-free-tools.md) | 30 free GitHub skills, Open Ultron, excluded paid items | DhSwBWNCHHX, Dg9m87nIzAg |
+
+**@adilet.fndr batch:** 30 posts from @adilet.fndr plus reel DhfQSeLOUiq from **@miftahul_islam_efaz**. **25 kept**, **6 dropped** as paid or not a prompting resource. See [sources.md](sources.md).
+
+Every prompt file now starts with YAML frontmatter (`id`, `title`, `category`, `branches`, `tags`, `accounts`, `sources`, `free_stack`) so a bot can filter without reading the whole repo.

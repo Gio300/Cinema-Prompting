@@ -21,3 +21,10 @@ Use prompts/04 (sprite stacking, scroll-reveal previews, visualize explainers, a
 - **AIVID:** prompts/09 coded explainer pipeline and film stages; prompts/10 keyframes + timestamps + transcript, retention rewrite.
 - **ScrappyGames:** prompts/11 complaint mining and question mining for controls; prompts/09 quiz hooks and step sequences.
 - All four: after applying, test for lag and bugs with the VLM + Docker + LLM check; next runs, simplify controllers and interaction.
+
+## Added from @adilet.fndr and @miftahul_islam_efaz (not sent)
+
+- **disco bot:** prompts/adilet-game-look-words.md for city, sky and vehicle looks; prompts/adilet-performance-twelve-words.md so big worlds stay fast.
+- **Meta VR:** prompts/adilet-performance-twelve-words.md first (culling, LOD, impostors, light baking, pooling, quantization). Keep Quest frame rate stable. Then prompts/adilet-game-look-words.md with the cheaper options. Free/open-source only.
+- **AIVID:** prompts/adilet-coded-reel-skill.md and prompts/adilet-game-build-and-playtest.md content plan, made with code, Playwright recording and FFmpeg.
+- **ScrappyGames:** prompts/adilet-game-build-and-playtest.md and the performance words.

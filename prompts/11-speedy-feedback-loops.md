@@ -1,3 +1,13 @@
+---
+id: 11-speedy-feedback-loops
+title: Feedback loops
+category: frameworks
+branches: [framework-prompts, gameplay-prompts, creative-ux]
+tags: [complaints, questions, feedback]
+accounts: [speedy_devv]
+sources: [speedy reels]
+free_stack: true
+---
 # 11 — Feedback loops: complaints, questions, views (@speedy_devv)
 
 Sources: @speedy_devv reels 4, 5, 6, 11, 14, 16, 18, 22, 24.
