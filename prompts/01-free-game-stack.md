@@ -1,3 +1,13 @@
+---
+id: 01-free-game-stack
+title: The free open-source game stack
+category: gameplay
+branches: [gameplay-prompts, tools-and-resources]
+tags: [game stack, open source, build loop]
+accounts: [pragmaticcoder.ai]
+sources: [DhejM7UOCcK]
+free_stack: true
+---
 # 01 — The free open-source game stack (reel 1)
 
 Source: reel 1, https://www.instagram.com/reel/DhejM7UOCcK/

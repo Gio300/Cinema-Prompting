@@ -1,3 +1,13 @@
+---
+id: 07-words-by-category
+title: Prompting words by category
+category: index
+branches: [gameplay-prompts, creative-ux]
+tags: [vocabulary, categories]
+accounts: [pragmaticcoder.ai, speedy_devv]
+sources: [kept reels]
+free_stack: true
+---
 # 07 — Prompting words by category
 
 Every kept prompting word from the reels, grouped the way the team builds. Each word is free to use and maps to Three.js / WebGL / WebXR / Canvas / GLSL / HTML5 or an open-source library.
@@ -64,4 +74,18 @@ Architecture for DELETE — Agent Wars: ES modules, Vite live reload, versioned 
 
 ```
 Before building, audit this prompt for vague words and replace each one with a named technique. Then do the whole job, test it in the browser, fix failures, and answer with the result first.
+```
+
+## Performance (added from @miftahul_islam_efaz reel DhfQSeLOUiq)
+frustum culling · occlusion culling · draw call batching · level of detail · billboard impostors · light baking · object pooling · mesh quantization · trim sheets · tree shaking · audio synthesis · procedural generation
+
+```
+The game is slow. Apply frustum culling, occlusion culling, draw call batching, level of detail, billboard impostors, light baking, object pooling, mesh quantization, trim sheets, tree shaking, audio synthesis and procedural generation, one at a time, and report frame time after each. Keep the look. Free tools only.
+```
+
+## Game look, later reels (added from @adilet.fndr)
+procedural instancing · PBR textures · planar reflections · emissive bloom · volumetric light · color grading · procedural geometry · atmospheric scattering · volumetric clouds · GPU particles · motion blur · high-poly modeling · layered materials · golden hour lighting · height fog · photorealistic textures · kitbashing · edge wear · fresnel reflections · HDR lighting
+
+```
+Upgrade the scene with procedural instancing, PBR textures, planar reflections, emissive bloom, volumetric light and color grading. For flight scenes add procedural mountains, atmospheric scattering, volumetric clouds, GPU particles and motion blur. For vehicles add kitbashing, edge wear, fresnel reflections and HDR lighting. Three.js, GLSL and Blender only.
 ```

@@ -1,3 +1,13 @@
+---
+id: 02-gameplay-twelve-words
+title: Twelve gameplay words
+category: gameplay
+branches: [gameplay-prompts]
+tags: [gameplay, motion, physics, controls]
+accounts: [pragmaticcoder.ai]
+sources: [DheB-GGBhAv]
+free_stack: true
+---
 # 02 — Twelve gameplay words (reel 2, the FIFA reel)
 
 Source: reel 2, https://www.instagram.com/reel/DheB-GGBhAv/
