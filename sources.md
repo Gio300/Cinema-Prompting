@@ -106,3 +106,45 @@ Triaged from each reel's caption and its frame contact sheets. **kept** = a prom
 | 44 | DgDd8DShZQ4 | Read a graphics card name | dropped — explainer |
 
 Totals: 44 reels. 25 kept, 19 dropped.
+
+# Source index — @adilet.fndr, plus one added reel
+
+Reviewed from captions, on-screen text and frames. Audio was mostly music, so spoken lines were not a source. Comment-gated prompt packs were not received; the technique names and workflows visible on screen or in the caption are what was kept.
+
+| # | Reel | Account | Topic | Status | Where used |
+|---|---|---|---|---|---|
+| 1 | Ddi5_OkoiDa | adilet.fndr | Five cost traps in a vibe-coded app | kept (checklist from on-screen traps; prompt was gated) | prompts/adilet-launch-checks.md |
+| 2 | DdyqycEINNe | adilet.fndr | Six legal risks and the audit prompt | kept (checklist; not legal advice) | prompts/adilet-launch-checks.md |
+| 3 | De4byPBoLWT | adilet.fndr | One line to a coded reel | kept (workflow; skill folder gated) | prompts/adilet-coded-reel-skill.md |
+| 4 | De6BhOXo0s3 | adilet.fndr | Same coded-reel skill | kept (duplicate workflow) | prompts/adilet-coded-reel-skill.md |
+| 5 | De6cx6MRxbZ | adilet.fndr | Coded reels in any style | kept | prompts/adilet-coded-reel-skill.md |
+| 6 | De8yh94R0SZ | adilet.fndr | 221-file reel skill | kept | prompts/adilet-coded-reel-skill.md |
+| 7 | De9RuthIkyL | adilet.fndr | Reels made in code on the Mac | kept | prompts/adilet-coded-reel-skill.md |
+| 8 | DeEiGKKIKqB | adilet.fndr | Four free open-source setup skills | kept | prompts/adilet-agent-setup-and-memory.md |
+| 9 | DeJr2zFIDFG | adilet.fndr | Four memory plugins | kept (as memory behaviours) | prompts/adilet-agent-setup-and-memory.md |
+| 10 | De_3hwXIBYi | adilet.fndr | Step-by-step coded reel setup | kept | prompts/adilet-coded-reel-skill.md |
+| 11 | DekHOftx6fx | adilet.fndr | YepAPI, pay per call | dropped — paid API |
+| 12 | DeuAHM9oODw | adilet.fndr | Four things before launch, done in Runable | kept (checklist only; Runable dropped) | prompts/adilet-launch-checks.md |
+| 13 | Dewd3jKIJ4O | adilet.fndr | ChatLLM subscription | dropped — paid |
+| 14 | DfKEQRUoIyd | adilet.fndr | 191-file reel folder, self-check | kept | prompts/adilet-coded-reel-skill.md |
+| 15 | Dg4SBm1oneQ | adilet.fndr | Draft in 480p, upscale the winner, Higgsfield | kept (draft-then-finish habit only; Higgsfield dropped) | tools/adilet-free-tools.md |
+| 16 | Dg4tKHjIRSM | adilet.fndr | ChatGPT Business offer and Higgsfield ads | dropped — promo and paid tool |
+| 17 | Dg7KSA8IES4 | adilet.fndr | Unlimited coded reels | kept | prompts/adilet-coded-reel-skill.md |
+| 18 | Dg9NXseIY0g | adilet.fndr | One prompt builds a browser game, AI plays it, content from gameplay | kept (Three.js build, playtest and content plan; Higgsfield dropped) | prompts/adilet-game-build-and-playtest.md |
+| 19 | Dg9m87nIzAg | adilet.fndr | Open Ultron, free voice assistant | kept (free open-source tool) | tools/adilet-free-tools.md |
+| 20 | DhAra6Yo83o | adilet.fndr | CapCut plugin in ChatGPT | dropped — paid editor |
+| 21 | DhD9wkNKJLQ | adilet.fndr | Muse Video on Higgsfield | dropped — paid / trial |
+| 22 | DhNFbNXI-04 | adilet.fndr | One clip, many ad variations, Renoise | kept (test-many-hooks habit only; Renoise dropped) | tools/adilet-free-tools.md |
+| 23 | DhPK71coq5C | adilet.fndr | Seedance 2.6 on CapCut | dropped — paid |
+| 24 | DhSwBWNCHHX | adilet.fndr | 30 free GitHub skills | kept | tools/adilet-free-tools.md |
+| 25 | DhU0NFYETNn | adilet.fndr | 6 free courses | kept (learning order; some practice needs a paid plan) | prompts/adilet-agent-setup-and-memory.md |
+| 26 | DhYcPrbEf6t | adilet.fndr | 10 usage-limit fixes | kept | prompts/adilet-agent-setup-and-memory.md |
+| 27 | DhZ-atpKWaC | adilet.fndr | City look words | kept | prompts/adilet-game-look-words.md |
+| 28 | Dha4nHfovpc | adilet.fndr | Jet look words | kept | prompts/adilet-game-look-words.md |
+| 29 | DhdgpgMxtRl | adilet.fndr | Shooter look words | kept (Higgsfield sound dropped) | prompts/adilet-game-look-words.md |
+| 30 | Dhdyt03KvQv | adilet.fndr | Car look words | kept (Higgsfield sound dropped) | prompts/adilet-game-look-words.md |
+| 31 | DhfQSeLOUiq | **miftahul_islam_efaz** | 12 performance words instead of "fix the lag" | kept | prompts/adilet-performance-twelve-words.md |
+
+Reel 31 was added by Johnny to this batch. It is from a different account, **@miftahul_islam_efaz**, not @adilet.fndr.
+
+Totals for this batch: 31 items. 25 kept, 6 dropped.

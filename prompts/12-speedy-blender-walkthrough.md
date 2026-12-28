@@ -1,3 +1,13 @@
+---
+id: 12-speedy-blender-walkthrough
+title: Floor plan to Blender walkthrough
+category: cinema
+branches: [cinema-prompts, tools-and-resources]
+tags: [blender, camera path, walkthrough]
+accounts: [speedy_devv]
+sources: [DhRQ0zFBjm5]
+free_stack: true
+---
 # 12 — Floor plan to 3D walkthrough in Blender (@speedy_devv)
 
 Source: @speedy_devv reel 26, "Is Claude now taking architects' jobs?"
