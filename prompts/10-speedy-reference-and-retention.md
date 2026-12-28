@@ -1,3 +1,13 @@
+---
+id: 10-speedy-reference-retention
+title: Reference inputs and retention rewrites
+category: frameworks
+branches: [framework-prompts]
+tags: [keyframes, transcript, retention]
+accounts: [speedy_devv]
+sources: [speedy reels 12, 25]
+free_stack: true
+---
 # 10 — Reference inputs and retention rewrites (@speedy_devv)
 
 Sources: @speedy_devv reels 12 and 25.

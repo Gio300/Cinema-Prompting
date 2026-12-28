@@ -1,3 +1,13 @@
+---
+id: 05-prompt-frameworks
+title: Prompt frameworks and agent workflows
+category: frameworks
+branches: [framework-prompts]
+tags: [workflow, agents, loop]
+accounts: [pragmaticcoder.ai]
+sources: [several]
+free_stack: true
+---
 # 05 — Prompt frameworks and agent workflows (reels 4, 6, 7, 15, 25, 27, 28, 33, 39, 40, 43, 44, 45)
 
 These reels are about how to prompt and how to run an AI build. Only the free, tool-agnostic techniques are kept. Product names that are paid or tied to one vendor are left out; the technique is written so it works with any assistant and our free stack.
