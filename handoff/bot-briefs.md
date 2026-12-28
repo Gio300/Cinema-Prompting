@@ -28,3 +28,11 @@ Use prompts/04 (sprite stacking, scroll-reveal previews, visualize explainers, a
 - **Meta VR:** prompts/adilet-performance-twelve-words.md first (culling, LOD, impostors, light baking, pooling, quantization). Keep Quest frame rate stable. Then prompts/adilet-game-look-words.md with the cheaper options. Free/open-source only.
 - **AIVID:** prompts/adilet-coded-reel-skill.md and prompts/adilet-game-build-and-playtest.md content plan, made with code, Playwright recording and FFmpeg.
 - **ScrappyGames:** prompts/adilet-game-build-and-playtest.md and the performance words.
+
+## Added from @al.ghaili.ai (not sent)
+
+- **disco bot:** prompts/al-ghaili-make-it-realistic.md. Give the assistant the look-word files as the pack, say "make it realistic", and require it to pick upgrades, build them, and fix what its own check finds.
+- **Meta VR:** same method, but keep Quest frame rate first. After the look pass, apply prompts/adilet-performance-twelve-words.md if the scene slows down. Free/open-source only.
+- **AIVID:** use the self-check step (look at the result, name what looks wrong, fix it) on cinematic shots.
+- **ScrappyGames:** same three-word trigger on browser mini-games, picking only upgrades that fit that game.
+

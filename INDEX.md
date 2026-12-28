@@ -8,8 +8,9 @@ Machine-readable version: [catalog.json](catalog.json).
 
 | If the request is about | Open |
 |---|---|
-| cinematic look, lighting, film look | prompts/03-cinematic-twelve-words.md, prompts/adilet-game-look-words.md, prompts/06-coded-cinematics.md |
+| cinematic look, lighting, film look | prompts/03-cinematic-twelve-words.md, prompts/adilet-game-look-words.md, prompts/al-ghaili-make-it-realistic.md, prompts/06-coded-cinematics.md |
 | gameplay feel, movement, physics, controls | prompts/02-gameplay-twelve-words.md, prompts/01-free-game-stack.md |
+| make a flat game look realistic without learning graphics words, prompt pack, self-check | prompts/al-ghaili-make-it-realistic.md, prompts/adilet-game-look-words.md |
 | lag, FPS, performance, Quest frame rate | prompts/adilet-performance-twelve-words.md |
 | build a browser game, playtest it, make trailers from gameplay | prompts/adilet-game-build-and-playtest.md |
 | coded reels, explainers, one line to a video | prompts/adilet-coded-reel-skill.md, prompts/09-speedy-coded-explainers.md |
@@ -46,6 +47,7 @@ Machine-readable version: [catalog.json](catalog.json).
 | adilet-launch-checks | frameworks | framework-prompts | launch, cost, legal checklist, accessibility, security, competitors | prompts/adilet-launch-checks.md |
 | adilet-performance-twelve-words | gameplay | gameplay-prompts, cinema-prompts | performance, fps, lag, culling, lod, three.js, quest | prompts/adilet-performance-twelve-words.md |
 | adilet-free-tools | tools | tools-and-resources | github skills, open source, voice assistant, courses | tools/adilet-free-tools.md |
+| al-ghaili-make-it-realistic | cinema | cinema-prompts, gameplay-prompts, framework-prompts | realistic, prompt pack, self check, lighting, materials, browser game | prompts/al-ghaili-make-it-realistic.md |
 | speedy-free-tools | tools | tools-and-resources | blender, ffmpeg, whisper, free tools | tools/speedy-free-tools.md |
 
-Accounts covered: @pragmaticcoder.ai, @speedy_devv, @adilet.fndr, and @miftahul_islam_efaz (reel DhfQSeLOUiq).
+Accounts covered: @pragmaticcoder.ai, @speedy_devv, @adilet.fndr, @miftahul_islam_efaz (reel DhfQSeLOUiq), and @al.ghaili.ai (reel DhfuXv_APpy).
