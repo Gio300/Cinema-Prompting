@@ -104,3 +104,12 @@ Start with [INDEX.md](INDEX.md) or [catalog.json](catalog.json). Topic branches 
 **@adilet.fndr batch:** 30 posts from @adilet.fndr plus reel DhfQSeLOUiq from **@miftahul_islam_efaz**. **25 kept**, **6 dropped** as paid or not a prompting resource. See [sources.md](sources.md).
 
 Every prompt file now starts with YAML frontmatter (`id`, `title`, `category`, `branches`, `tags`, `accounts`, `sources`, `free_stack`) so a bot can filter without reading the whole repo.
+
+## Added from @al.ghaili.ai
+
+| File | What it holds | Source |
+|---|---|---|
+| [prompts/al-ghaili-make-it-realistic.md](prompts/al-ghaili-make-it-realistic.md) | Drop a pack of named upgrades, type "make it realistic", let the assistant pick, build, check its own work and fix what looks wrong | reel DhfuXv_APpy |
+
+The 100-prompt file in that reel is comment-gated and was not received. The method is kept, plus the three upgrades visible on screen. Claude in the reel is treated as any coding assistant.
+

@@ -148,3 +148,15 @@ Reviewed from captions, on-screen text and frames. Audio was mostly music, so sp
 Reel 31 was added by Johnny to this batch. It is from a different account, **@miftahul_islam_efaz**, not @adilet.fndr.
 
 Totals for this batch: 31 items. 25 kept, 6 dropped.
+
+# Source index — @al.ghaili.ai
+
+Johnny sent this reel on 2026-12-28 because the methodology may be useful. It is from **@al.ghaili.ai**, not @adilet.fndr.
+
+Reviewed from the caption, on-screen text and frames. Whisper found almost no speech; the audio is mostly music, and the spoken lines are the burned-in captions. The file `make-it-realistic.txt` (100 prompts) and the simple guide are comment-gated. They were not received. Kept: the method, and the three numbered upgrades visible on screen.
+
+| # | Reel | Account | Topic | Status | Where used |
+|---|---|---|---|---|---|
+| 1 | DhfuXv_APpy | **al.ghaili.ai** | Drop a 100-prompt file, type "make it realistic", the assistant picks upgrades, builds them, checks its own work and fixes what looks wrong | kept (method and visible upgrades 1, 37 and 40; the gated file of 100 was not received) | prompts/al-ghaili-make-it-realistic.md |
+
+Totals for this reel: 1 item. 1 kept, 0 dropped.
