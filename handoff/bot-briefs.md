@@ -13,3 +13,11 @@ Use prompts/03 in order (soft shadows → ACES), prompts/02 broadcast camera, pr
 
 ## @ScrappyGames — mini-games
 Use prompts/04 (sprite stacking, scroll-reveal previews, visualize explainers, anti-algorithm ideas, code-made preview clips), prompts/02 gameplay feel words, and prompts/08 "Mini-games". Mini-game browser: full screen, previews that open, free stack only.
+
+## Added from @speedy_devv (not sent)
+
+- **disco bot:** prompts/12 Blender camera-path fly-throughs; prompts/09 exploded view, cutaway, camera path.
+- **Meta VR:** prompts/12 walkthrough path for guided tours; prompts/11 complaint/question mining on comfort and controls.
+- **AIVID:** prompts/09 coded explainer pipeline and film stages; prompts/10 keyframes + timestamps + transcript, retention rewrite.
+- **ScrappyGames:** prompts/11 complaint mining and question mining for controls; prompts/09 quiz hooks and step sequences.
+- All four: after applying, test for lag and bugs with the VLM + Docker + LLM check; next runs, simplify controllers and interaction.

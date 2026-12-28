@@ -52,3 +52,57 @@ Status: **kept** = prompting words, techniques or frameworks kept and converted 
 | 46 | Devav4iBMF5 | Hosted constrained-decoding models | dropped — hosted service / not applicable |
 
 Totals: 46 reels. 19 kept, 27 dropped.
+
+
+# Source index — @speedy_devv reels, top to bottom
+
+Triaged from each reel's caption and its frame contact sheets. **kept** = a prompting skill, workflow or free/open-source technique. **dropped** = explainer or news with no prompting skill, paid, or not a creative/prompting resource.
+
+| # | Reel | Topic | Status | Where used |
+|---|---|---|---|---|
+| 1 | DgSLa9rh9Y3 | Biggest building explainer | dropped — explainer, no prompt |
+| 2 | DeZ-ddqMWFE | How a phone keyboard works | dropped — explainer (exploded-view style noted in prompts/09) |
+| 3 | DeW3kuNM2v5 | How a touchscreen works | dropped — explainer (style noted in prompts/09) |
+| 4 | DhgEklYhn8t | First 100 users: complaints become videos | kept (complaint mining) | prompts/11 |
+| 5 | DhdM9TWBb7B | Did Claude solve distribution | kept (learn-from-views loop) | prompts/11 |
+| 6 | DhfS3Y5gFNu | Claude promotes your app | kept (same loop) | prompts/11 |
+| 7 | DhaoPyUMDUL | Can Claude make videos like these | kept (coded video workflow) | prompts/09 |
+| 8 | Dhd2PKYhT8_ | How a film is made panel | kept (film stages) | prompts/09 |
+| 9 | Dhdhq08ORyc | Gamers leaking documents | dropped — news explainer |
+| 10 | DhbYVlChglW | Claude Code for hacking | dropped — not a prompting or creative resource |
+| 11 | Dhc9YdzBsns | Claude as social media manager | kept (take apart → script → review loop) | prompts/11 |
+| 12 | DhcuB6yh1Au | 3 tools before you ask for a video | kept (keyframes, timestamps, transcript) | prompts/10 |
+| 13 | Dha89Y6umdV | Who pays for free VPNs | dropped — explainer |
+| 14 | DhaYmvzCrVN | Quiz hook "nobody knows we exist" | kept (quiz hook) | prompts/11 |
+| 15 | DhaJMGJp0aP | Kill your software bill | kept (free alternatives, Crawl4AI, check before install) | tools/speedy-free-tools.md |
+| 16 | DhYDZihi7nt | Fill a week of Instagram | kept (content loop; connector not used) | prompts/11 |
+| 17 | DhVvumohiNp | Zip bomb explainer | dropped — explainer |
+| 18 | DhXz3GbpaRB | Marketing team with zero employees | kept (question mining; ElevenLabs excluded) | prompts/11 |
+| 19 | DhXkb2XAQAc | Videos in 3 steps | kept (3-step workflow) | prompts/09 |
+| 20 | DhTcIlTRjMu | RAM sticks explainer | dropped — explainer |
+| 21 | DhVephEzTIc | Post a video every day | kept (folder → script → edit) | prompts/09 |
+| 22 | DhVDNHGT4pu | Claude runs your Instagram | kept (same loop; connector not used) | prompts/11 |
+| 23 | DhUMIYOpiNy | E-ink displays | dropped — explainer |
+| 24 | DhSqNRJO_ah | $3,000 with Claude | kept (read repeated customer questions) | prompts/11 |
+| 25 | DhR9k5mBLMh | Claude runs your YouTube | kept (retention rewrite) | prompts/10 |
+| 26 | DhRQ0zFBjm5 | Claude Code to Blender walkthrough | kept (Blender camera path; Seedance dropped) | prompts/12 |
+| 27 | DhQqgJGhikK | PS5 orientation | dropped — explainer |
+| 28 | DgfLn-ZiF9c | Animated explainers folder | kept (coded explainers) | prompts/09 |
+| 29 | DhBd4vCCnY5 | AI servers under the sea | dropped — explainer |
+| 30 | Dg_GWaFzzJU | Do you own your GPU | dropped — explainer |
+| 31 | DgunWTsTicC | Pythagoras and search by meaning | dropped — explainer |
+| 32 | Dgr8sH5wv_n | OLED vs QLED | dropped — explainer |
+| 33 | Dgr0oIaSx5W | How one line becomes GPT | dropped — explainer |
+| 34 | Dgk3SogIWf_ | Gaming PC build order | dropped — explainer |
+| 35 | DghWimWhs-_ | Deleted video rebuilt from the folder | kept (rebuildable project folder) | prompts/09 |
+| 36 | DgfDMHtz_2v | One question only a job insider knows | kept (insider question) | prompts/09 |
+| 37 | DgVOJJqvidL | One sentence in, explainer out | kept | prompts/09 |
+| 38 | DgVWaOBBxmv | Server left open | dropped — explainer |
+| 39 | DgMlCzBhRBB | View counter story, drawn in code | kept (coded story) | prompts/09 |
+| 40 | DgNOUD8hf-_ | Soda from a glass bottle | kept (hook question format) | prompts/09 |
+| 41 | DgNIwI3q__4 | Professional or not, all made with code | kept (quiz format, code-made) | prompts/09, prompts/11 |
+| 42 | DgFOTRKhIGx | Meta vs k-means | dropped — explainer |
+| 43 | DgEDoKqo6sR | Videos with code, no Higgsfield | kept (code instead of paid generator) | prompts/09 |
+| 44 | DgDd8DShZQ4 | Read a graphics card name | dropped — explainer |
+
+Totals: 44 reels. 25 kept, 19 dropped.

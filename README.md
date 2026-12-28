@@ -61,3 +61,26 @@ When something looks wrong, use the symptom → word pattern: *feet sliding → 
 ## Credit
 
 Prompting words and techniques are drawn from the public reels of @pragmaticcoder.ai. Prompts here are rewritten for DELETE — Agent Wars. Reel 3's street scene credits: Car Concept by Eric Chadwick / DGG (Khronos) and traffic cars by Daniel Zhabotinsky, CC BY 4.0.
+
+## Branch Directory
+
+| Branch | What it holds |
+|---|---|
+| [main](https://github.com/Gio300/Cinema-Prompting/tree/main) | Everything: @pragmaticcoder.ai prompts, @speedy_devv prompts, tools, sources |
+| [cinema-prompts](https://github.com/Gio300/Cinema-Prompting/tree/cinema-prompts) | Cinematic look, coded cinematics, coded explainers, Blender walkthroughs |
+| [gameplay-prompts](https://github.com/Gio300/Cinema-Prompting/tree/gameplay-prompts) | Gameplay feel words, free game stack, controls and interaction |
+| [framework-prompts](https://github.com/Gio300/Cinema-Prompting/tree/framework-prompts) | Prompt frameworks, workflows, reference inputs, retention and feedback loops |
+| [creative-ux](https://github.com/Gio300/Cinema-Prompting/tree/creative-ux) | Creative techniques, explainer visuals, UI/UX words, hooks |
+| [tools-and-resources](https://github.com/Gio300/Cinema-Prompting/tree/tools-and-resources) | Free and open-source tools and resources |
+
+## Added from @speedy_devv
+
+| File | What it holds | Source reels |
+|---|---|---|
+| [prompts/09-speedy-coded-explainers.md](prompts/09-speedy-coded-explainers.md) | One sentence → script → scene list → every frame in code → voice → render; film stages; 3 steps; explainer visual vocabulary | 7, 8, 19, 21, 28, 35, 36, 37, 39, 40, 41, 43 |
+| [prompts/10-speedy-reference-and-retention.md](prompts/10-speedy-reference-and-retention.md) | Three inputs before a video (keyframes, timestamps, transcript); retention rewrite | 12, 25 |
+| [prompts/11-speedy-feedback-loops.md](prompts/11-speedy-feedback-loops.md) | Complaint mining, question mining, learn-from-results loop, quiz hooks | 4, 5, 6, 11, 14, 16, 18, 22, 24 |
+| [prompts/12-speedy-blender-walkthrough.md](prompts/12-speedy-blender-walkthrough.md) | Floor plan → Blender model → camera path → walkthrough, no paid video model | 26 |
+| [tools/speedy-free-tools.md](tools/speedy-free-tools.md) | Free tools: Blender, FFmpeg, local Whisper, Canvas/Three.js, MediaRecorder, Web Speech, Piper, Crawl4AI; excluded paid items | 12, 15, 26, 43 |
+
+**@speedy_devv filter result:** 44 reels reviewed. **25 kept**, **19 dropped** (explainers and news with no prompting skill, a hacking roundup, paid services). See the @speedy_devv section in [sources.md](sources.md).
