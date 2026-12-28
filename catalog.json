@@ -164,7 +164,7 @@
     },
     {
       "id": "08-master-prompts",
-      "title": "Master prompts for DELETE — Agent Wars",
+      "title": "Master prompts for DELETE \u2014 Agent Wars",
       "category": "masters",
       "branches": [
         "cinema-prompts",
@@ -492,6 +492,33 @@
       ],
       "free_stack": true,
       "path": "tools/speedy-free-tools.md"
+    },
+    {
+      "id": "al-ghaili-make-it-realistic",
+      "title": "Make-it-realistic method: a prompt pack, three words, then a self-check",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "gameplay-prompts",
+        "framework-prompts"
+      ],
+      "tags": [
+        "realistic",
+        "prompt pack",
+        "self check",
+        "lighting",
+        "materials",
+        "browser game",
+        "three.js"
+      ],
+      "accounts": [
+        "al.ghaili.ai"
+      ],
+      "sources": [
+        "DhfuXv_APpy"
+      ],
+      "free_stack": true,
+      "path": "prompts/al-ghaili-make-it-realistic.md"
     }
   ]
 }
