@@ -4,6 +4,7 @@ title: Floor plan to Blender walkthrough
 category: cinema
 branches: [cinema-prompts, tools-and-resources]
 tags: [blender, camera path, walkthrough]
+keywords: [blender, walkthrough, floorplan, camera, 3d]
 accounts: [speedy_devv]
 sources: [DhRQ0zFBjm5]
 free_stack: true

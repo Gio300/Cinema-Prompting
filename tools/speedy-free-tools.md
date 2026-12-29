@@ -4,6 +4,7 @@ title: Free tools and resources from @speedy_devv
 category: tools
 branches: [tools-and-resources]
 tags: [blender, ffmpeg, whisper, free tools]
+keywords: [tools, blender, ffmpeg, whisper, opensource]
 accounts: [speedy_devv]
 sources: [speedy reels]
 free_stack: true

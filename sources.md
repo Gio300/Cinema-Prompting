@@ -148,3 +148,44 @@ Reviewed from captions, on-screen text and frames. Audio was mostly music, so sp
 Reel 31 was added by Johnny to this batch. It is from a different account, **@miftahul_islam_efaz**, not @adilet.fndr.
 
 Totals for this batch: 31 items. 25 kept, 6 dropped.
+
+# Source index — @al.ghaili.ai
+
+Johnny sent this reel on 2026-12-28 because the methodology may be useful. It is from **@al.ghaili.ai**, not @adilet.fndr.
+
+Reviewed from the caption, on-screen text and frames. Whisper found almost no speech; the audio is mostly music, and the spoken lines are the burned-in captions. The file `make-it-realistic.txt` (100 prompts) and the simple guide are comment-gated. They were not received. Kept: the method, and the three numbered upgrades visible on screen.
+
+| # | Reel | Account | Topic | Status | Where used |
+|---|---|---|---|---|---|
+| 1 | DhfuXv_APpy | **al.ghaili.ai** | Drop a 100-prompt file, type "make it realistic", the assistant picks upgrades, builds them, checks its own work and fixes what looks wrong | kept (method and visible upgrades 1, 37 and 40; the gated file of 100 was not received) | prompts/al-ghaili-make-it-realistic.md |
+
+Totals for this reel: 1 item. 1 kept, 0 dropped.
+
+# Source index — @xv.council and @peek.engineer
+
+Johnny sent reel DhcADdhgt-P on 2026-12-29 and added reel DgSXyGAuYtE in the same run. They are from **@xv.council** and **@peek.engineer**.
+
+Reviewed from the caption, on-screen text, frames and a Whisper transcript of the speech. Both reels are single videos, not carousels, and neither is marked as part of a numbered series. The twelve paste-ready prompts in the @xv.council reel are comment-gated ("Comment BUILD"). They were not received. Kept: the twelve words and their on-screen descriptions.
+
+| # | Reel | Account | Topic | Status | Where used |
+|---|---|---|---|---|---|
+| 1 | DhcADdhgt-P | **xv.council** | Flat coded space game, "make it look real" won't help, twelve named look words added one at a time | kept (twelve words and descriptions; the gated twelve prompts were not received; Claude treated as any coding assistant) | prompts/xv-council-space-twelve-words.md |
+| 2 | DgSXyGAuYtE | **peek.engineer** | GTA 6 crowd animation: varied reactions, bone curves, modular motion blocks, body-type scaling, active balance | kept (techniques turned into a Three.js prompt; no tools named, nothing paid) | prompts/peek-engineer-npc-motion-blocks.md |
+
+Totals for these reels: 2 items. 2 kept, 0 dropped.
+
+## @waithowstudio (2026-12-29)
+
+Profile: https://www.instagram.com/waithowstudio/ — 9 public reels fetched via anonymous instaloader (newest to oldest). **3 kept**, **6 dropped**. Wait How Studio's paid $49 "AI 3D Skill" and paid studio production services on `waithowstudio.com` were excluded.
+
+| # | Shortcode | Date (UTC) | Status | Topic / Reason | Target file |
+|---|---|---|---|---|---|
+| 1 | `DhYeoWMJ5kE` | 2026-12-25 | **Kept** | Twelve desert realism technical words (procedural noise, normal mapping, roughness map, AO, soft directional shadows, subsurface scattering, planar reflection, water caustics, Fresnel rim light, volumetric fog, emissive bloom, ACES filmic tone mapping); comment-gated NITRO pack not obtained | `prompts/waithow-desert-realism-twelve-words.md` |
+| 2 | `DhV9BgrpTFI` | 2026-12-24 | **Kept** | Storyboard-first one-prompt 3D direction + sentence-level revisions ("tighter orbit", "bigger headlines", "sharper contrast"); rewritten model-agnostically; comment-gated CLAUDE breakdown excluded | `prompts/waithow-storyboard-first-direction.md` |
+| 3 | `DhIwKPMp4m1` | 2026-12-19 | **Kept** | Ten high-craft UI micro-interactions (Toggle Squash, Hold to Confirm, Magnetic Button, Tab Pill Glide, Skeleton Handoff, Button to Progress, Origin-Aware Menu, Search Expand, Velocity Tilt, Liquid Heart); comment-gated UI pack not obtained | `prompts/waithow-ui-micro-interactions.md` |
+| 4 | `Dg_3OB4J67U` | 2026-12-16 | Dropped | Wall Street $300M fiber tunnel vs open-air microwave towers — finance/telecom explainer, no prompting | — |
+| 5 | `DhDvBUnpR7r` | 2026-12-17 | Dropped | Studio promo ($40K agency film vs 3D system, comment STUDIO/WORLD) — paid studio/skill marketing, no transferable prompting | — |
+| 6 | `Dg9sFfbpd0B` | 2026-12-15 | Dropped | Airport X-ray scanner TIP security testing — tech explainer, no prompting | — |
+| 7 | `Dg6_wgepYTl` | 2026-12-14 | Dropped | Sequoia "sell the autopilot, not the copilot" — AI business commentary, no prompting | — |
+| 8 | `Dg4HmK2pwNK` | 2026-12-13 | Dropped | Elon Musk Terafab Texas & orbital data centers — semiconductor/tech news explainer, no prompting | — |
+| 9 | `Dg3Aun3p1cF` | 2026-12-12 | Dropped | Contactless payment card ISO/IEC 14443 / EMV ARQC — hardware explainer, no prompting | — |
