@@ -8,8 +8,10 @@ Machine-readable version: [catalog.json](catalog.json).
 
 | If the request is about | Open |
 |---|---|
-| cinematic look, lighting, film look | prompts/03-cinematic-twelve-words.md, prompts/adilet-game-look-words.md, prompts/al-ghaili-make-it-realistic.md, prompts/06-coded-cinematics.md |
+| cinematic look, lighting, film look | prompts/03-cinematic-twelve-words.md, prompts/adilet-game-look-words.md, prompts/al-ghaili-make-it-realistic.md, prompts/xv-council-space-twelve-words.md, prompts/06-coded-cinematics.md |
 | gameplay feel, movement, physics, controls | prompts/02-gameplay-twelve-words.md, prompts/01-free-game-stack.md |
+| space scene look, ships, asteroids, nebula, engines | prompts/xv-council-space-twelve-words.md, prompts/adilet-game-look-words.md |
+| crowds, NPCs, character animation, reactions, ragdoll | prompts/peek-engineer-npc-motion-blocks.md, prompts/02-gameplay-twelve-words.md |
 | make a flat game look realistic without learning graphics words, prompt pack, self-check | prompts/al-ghaili-make-it-realistic.md, prompts/adilet-game-look-words.md |
 | lag, FPS, performance, Quest frame rate | prompts/adilet-performance-twelve-words.md |
 | build a browser game, playtest it, make trailers from gameplay | prompts/adilet-game-build-and-playtest.md |
@@ -48,6 +50,8 @@ Machine-readable version: [catalog.json](catalog.json).
 | adilet-performance-twelve-words | gameplay | gameplay-prompts, cinema-prompts | performance, fps, lag, culling, lod, three.js, quest | prompts/adilet-performance-twelve-words.md |
 | adilet-free-tools | tools | tools-and-resources | github skills, open source, voice assistant, courses | tools/adilet-free-tools.md |
 | al-ghaili-make-it-realistic | cinema | cinema-prompts, gameplay-prompts, framework-prompts | realistic, prompt pack, self check, lighting, materials, browser game | prompts/al-ghaili-make-it-realistic.md |
+| xv-council-space-twelve-words | cinema | cinema-prompts, gameplay-prompts | space, cinematic, greebles, pbr, displacement, nebula, image-based lighting, atmosphere, shadow maps, plasma exhaust, instancing, bloom, motion blur, color grade | prompts/xv-council-space-twelve-words.md |
+| peek-engineer-npc-motion-blocks | gameplay | gameplay-prompts | npc, crowd, animation, motion blocks, animation layers, stride scaling, ragdoll, active balance, reactions | prompts/peek-engineer-npc-motion-blocks.md |
 | speedy-free-tools | tools | tools-and-resources | blender, ffmpeg, whisper, free tools | tools/speedy-free-tools.md |
 
-Accounts covered: @pragmaticcoder.ai, @speedy_devv, @adilet.fndr, @miftahul_islam_efaz (reel DhfQSeLOUiq), and @al.ghaili.ai (reel DhfuXv_APpy).
+Accounts covered: @pragmaticcoder.ai, @speedy_devv, @adilet.fndr, @miftahul_islam_efaz (reel DhfQSeLOUiq), @al.ghaili.ai (reel DhfuXv_APpy), @xv.council (reel DhcADdhgt-P), and @peek.engineer (reel DgSXyGAuYtE).
