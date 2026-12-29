@@ -31,7 +31,16 @@
         "DhejM7UOCcK"
       ],
       "free_stack": true,
-      "path": "prompts/01-free-game-stack.md"
+      "path": "prompts/01-free-game-stack.md",
+      "keywords": [
+        "stack",
+        "opensource",
+        "threejs",
+        "webgl",
+        "physics",
+        "buildloop",
+        "tools"
+      ]
     },
     {
       "id": "02-gameplay-twelve-words",
@@ -53,7 +62,25 @@
         "DheB-GGBhAv"
       ],
       "free_stack": true,
-      "path": "prompts/02-gameplay-twelve-words.md"
+      "path": "prompts/02-gameplay-twelve-words.md",
+      "keywords": [
+        "gameplay",
+        "jump",
+        "grass",
+        "anisotropic",
+        "shadows",
+        "motion",
+        "footlock",
+        "ik",
+        "warping",
+        "impulse",
+        "magnus",
+        "targeting",
+        "cloth",
+        "camera",
+        "physics",
+        "controls"
+      ]
     },
     {
       "id": "03-cinematic-twelve-words",
@@ -74,7 +101,25 @@
         "Dhbq3LBhlUg"
       ],
       "free_stack": true,
-      "path": "prompts/03-cinematic-twelve-words.md"
+      "path": "prompts/03-cinematic-twelve-words.md",
+      "keywords": [
+        "cinematic",
+        "realistic",
+        "shadows",
+        "noise",
+        "normal",
+        "roughness",
+        "highpoly",
+        "ao",
+        "clearcoat",
+        "reflection",
+        "fog",
+        "blur",
+        "bloom",
+        "aces",
+        "lighting",
+        "materials"
+      ]
     },
     {
       "id": "04-free-creative-techniques",
@@ -95,7 +140,16 @@
         "DhBeKCZP8ZS"
       ],
       "free_stack": true,
-      "path": "prompts/04-free-creative-techniques.md"
+      "path": "prompts/04-free-creative-techniques.md",
+      "keywords": [
+        "creative",
+        "sprites",
+        "scroll",
+        "explainer",
+        "trailer",
+        "antialgorithm",
+        "previews"
+      ]
     },
     {
       "id": "05-prompt-frameworks",
@@ -116,7 +170,18 @@
         "several"
       ],
       "free_stack": true,
-      "path": "prompts/05-prompt-frameworks-and-workflows.md"
+      "path": "prompts/05-prompt-frameworks-and-workflows.md",
+      "keywords": [
+        "workflow",
+        "frameworks",
+        "agents",
+        "audit",
+        "drift",
+        "playwright",
+        "codemode",
+        "buildloop",
+        "architecture"
+      ]
     },
     {
       "id": "06-coded-cinematics",
@@ -138,7 +203,16 @@
         "DhOhGOXhWfa"
       ],
       "free_stack": true,
-      "path": "prompts/06-coded-cinematics.md"
+      "path": "prompts/06-coded-cinematics.md",
+      "keywords": [
+        "cinematic",
+        "slowmo",
+        "zoom",
+        "physics",
+        "sketch",
+        "camera",
+        "trailer"
+      ]
     },
     {
       "id": "07-words-by-category",
@@ -160,11 +234,25 @@
         "kept reels"
       ],
       "free_stack": true,
-      "path": "prompts/07-words-by-category.md"
+      "path": "prompts/07-words-by-category.md",
+      "keywords": [
+        "vocabulary",
+        "categories",
+        "cinematic",
+        "gameplay",
+        "ui",
+        "controls",
+        "shaders",
+        "physics",
+        "audio",
+        "architecture",
+        "performance",
+        "realistic"
+      ]
     },
     {
       "id": "08-master-prompts",
-      "title": "Master prompts for DELETE \u2014 Agent Wars",
+      "title": "Master prompts for DELETE — Agent Wars",
       "category": "masters",
       "branches": [
         "cinema-prompts",
@@ -182,7 +270,16 @@
         "kept reels"
       ],
       "free_stack": true,
-      "path": "prompts/08-agent-wars-master-prompts.md"
+      "path": "prompts/08-agent-wars-master-prompts.md",
+      "keywords": [
+        "master",
+        "agentwars",
+        "vr",
+        "quest",
+        "minigames",
+        "cinematic",
+        "gameplay"
+      ]
     },
     {
       "id": "09-speedy-coded-explainers",
@@ -205,7 +302,16 @@
         "speedy reels"
       ],
       "free_stack": true,
-      "path": "prompts/09-speedy-coded-explainers.md"
+      "path": "prompts/09-speedy-coded-explainers.md",
+      "keywords": [
+        "explainer",
+        "reels",
+        "script",
+        "voice",
+        "storyboard",
+        "animation",
+        "trailer"
+      ]
     },
     {
       "id": "10-speedy-reference-retention",
@@ -227,7 +333,15 @@
         "25"
       ],
       "free_stack": true,
-      "path": "prompts/10-speedy-reference-and-retention.md"
+      "path": "prompts/10-speedy-reference-and-retention.md",
+      "keywords": [
+        "retention",
+        "keyframes",
+        "transcript",
+        "pacing",
+        "hooks",
+        "script"
+      ]
     },
     {
       "id": "11-speedy-feedback-loops",
@@ -250,7 +364,15 @@
         "speedy reels"
       ],
       "free_stack": true,
-      "path": "prompts/11-speedy-feedback-loops.md"
+      "path": "prompts/11-speedy-feedback-loops.md",
+      "keywords": [
+        "feedback",
+        "complaints",
+        "questions",
+        "quiz",
+        "iteration",
+        "analytics"
+      ]
     },
     {
       "id": "12-speedy-blender-walkthrough",
@@ -272,7 +394,14 @@
         "DhRQ0zFBjm5"
       ],
       "free_stack": true,
-      "path": "prompts/12-speedy-blender-walkthrough.md"
+      "path": "prompts/12-speedy-blender-walkthrough.md",
+      "keywords": [
+        "blender",
+        "walkthrough",
+        "floorplan",
+        "camera",
+        "3d"
+      ]
     },
     {
       "id": "adilet-agent-setup-and-memory",
@@ -301,7 +430,16 @@
         "DhYcPrbEf6t"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-agent-setup-and-memory.md"
+      "path": "prompts/adilet-agent-setup-and-memory.md",
+      "keywords": [
+        "agents",
+        "memory",
+        "skills",
+        "limits",
+        "planning",
+        "review",
+        "context"
+      ]
     },
     {
       "id": "adilet-coded-reel-skill",
@@ -335,7 +473,16 @@
         "Dg7KSA8IES4"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-coded-reel-skill.md"
+      "path": "prompts/adilet-coded-reel-skill.md",
+      "keywords": [
+        "reels",
+        "skill",
+        "script",
+        "voice",
+        "captions",
+        "selfcheck",
+        "explainer"
+      ]
     },
     {
       "id": "adilet-game-build-and-playtest",
@@ -361,7 +508,15 @@
         "Dg9NXseIY0g"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-game-build-and-playtest.md"
+      "path": "prompts/adilet-game-build-and-playtest.md",
+      "keywords": [
+        "playtest",
+        "threejs",
+        "recording",
+        "trailer",
+        "gameplay",
+        "buildloop"
+      ]
     },
     {
       "id": "adilet-game-look-words",
@@ -391,7 +546,23 @@
         "Dhdyt03KvQv"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-game-look-words.md"
+      "path": "prompts/adilet-game-look-words.md",
+      "keywords": [
+        "realistic",
+        "pbr",
+        "lighting",
+        "particles",
+        "clouds",
+        "wear",
+        "kitbash",
+        "city",
+        "jet",
+        "shooter",
+        "car",
+        "fog",
+        "fresnel",
+        "bloom"
+      ]
     },
     {
       "id": "adilet-launch-checks",
@@ -417,7 +588,15 @@
         "DeuAHM9oODw"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-launch-checks.md"
+      "path": "prompts/adilet-launch-checks.md",
+      "keywords": [
+        "launch",
+        "legal",
+        "cost",
+        "security",
+        "accessibility",
+        "checklist"
+      ]
     },
     {
       "id": "adilet-performance-twelve-words",
@@ -443,7 +622,24 @@
         "DhfQSeLOUiq"
       ],
       "free_stack": true,
-      "path": "prompts/adilet-performance-twelve-words.md"
+      "path": "prompts/adilet-performance-twelve-words.md",
+      "keywords": [
+        "performance",
+        "lag",
+        "fps",
+        "culling",
+        "batching",
+        "lod",
+        "impostors",
+        "baking",
+        "pooling",
+        "quantization",
+        "trimsheets",
+        "treeshaking",
+        "audio",
+        "procedural",
+        "quest"
+      ]
     },
     {
       "id": "adilet-free-tools",
@@ -469,7 +665,15 @@
         "DhU0NFYETNn"
       ],
       "free_stack": true,
-      "path": "tools/adilet-free-tools.md"
+      "path": "tools/adilet-free-tools.md",
+      "keywords": [
+        "tools",
+        "skills",
+        "memory",
+        "voice",
+        "courses",
+        "opensource"
+      ]
     },
     {
       "id": "speedy-free-tools",
@@ -491,7 +695,14 @@
         "speedy reels"
       ],
       "free_stack": true,
-      "path": "tools/speedy-free-tools.md"
+      "path": "tools/speedy-free-tools.md",
+      "keywords": [
+        "tools",
+        "blender",
+        "ffmpeg",
+        "whisper",
+        "opensource"
+      ]
     },
     {
       "id": "al-ghaili-make-it-realistic",
@@ -518,7 +729,16 @@
         "DhfuXv_APpy"
       ],
       "free_stack": true,
-      "path": "prompts/al-ghaili-make-it-realistic.md"
+      "path": "prompts/al-ghaili-make-it-realistic.md",
+      "keywords": [
+        "realistic",
+        "promptpack",
+        "selfcheck",
+        "lighting",
+        "materials",
+        "threejs",
+        "workflow"
+      ]
     },
     {
       "id": "xv-council-space-twelve-words",
@@ -551,7 +771,24 @@
         "DhcADdhgt-P"
       ],
       "free_stack": true,
-      "path": "prompts/xv-council-space-twelve-words.md"
+      "path": "prompts/xv-council-space-twelve-words.md",
+      "keywords": [
+        "space",
+        "cinematic",
+        "realistic",
+        "greebles",
+        "pbr",
+        "displacement",
+        "nebula",
+        "ibl",
+        "atmosphere",
+        "shadows",
+        "plasma",
+        "instancing",
+        "bloom",
+        "blur",
+        "colorgrade"
+      ]
     },
     {
       "id": "peek-engineer-npc-motion-blocks",
@@ -579,7 +816,152 @@
         "DgSXyGAuYtE"
       ],
       "free_stack": true,
-      "path": "prompts/peek-engineer-npc-motion-blocks.md"
+      "path": "prompts/peek-engineer-npc-motion-blocks.md",
+      "keywords": [
+        "npc",
+        "crowd",
+        "animation",
+        "jump",
+        "motion",
+        "retargeting",
+        "ragdoll",
+        "balance",
+        "reactions"
+      ]
+    },
+    {
+      "id": "waithow-desert-realism-twelve-words",
+      "title": "Twelve desert realism words: from flat 3D to a film-grade chase (@waithowstudio)",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "realistic",
+        "desert",
+        "vehicles",
+        "lighting",
+        "materials",
+        "water",
+        "caustics",
+        "fresnel",
+        "subsurface",
+        "volumetric fog",
+        "bloom",
+        "aces"
+      ],
+      "keywords": [
+        "realistic",
+        "noise",
+        "procedural",
+        "normal",
+        "roughness",
+        "ao",
+        "shadows",
+        "subsurface",
+        "reflection",
+        "water",
+        "caustics",
+        "fresnel",
+        "fog",
+        "bloom",
+        "aces",
+        "lighting",
+        "materials"
+      ],
+      "accounts": [
+        "waithowstudio"
+      ],
+      "sources": [
+        "DhYeoWMJ5kE"
+      ],
+      "free_stack": true,
+      "path": "prompts/waithow-desert-realism-twelve-words.md"
+    },
+    {
+      "id": "waithow-storyboard-first-direction",
+      "title": "Storyboard-first one-prompt 3D direction and sentence-level revisions (@waithowstudio)",
+      "category": "frameworks",
+      "branches": [
+        "cinema-prompts",
+        "framework-prompts"
+      ],
+      "tags": [
+        "storyboard",
+        "direction",
+        "coded cinematics",
+        "camera",
+        "trailers",
+        "iteration",
+        "workflow"
+      ],
+      "keywords": [
+        "storyboard",
+        "direction",
+        "orbit",
+        "contrast",
+        "headlines",
+        "keynote",
+        "trailer",
+        "cinematic",
+        "workflow",
+        "camera"
+      ],
+      "accounts": [
+        "waithowstudio"
+      ],
+      "sources": [
+        "DhV9BgrpTFI"
+      ],
+      "free_stack": true,
+      "path": "prompts/waithow-storyboard-first-direction.md"
+    },
+    {
+      "id": "waithow-ui-micro-interactions",
+      "title": "Ten high-craft UI micro-interactions AI skips unless you ask (@waithowstudio)",
+      "category": "creative-ux",
+      "branches": [
+        "creative-ux",
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "ui",
+        "ux",
+        "micro-interactions",
+        "animations",
+        "css",
+        "transitions",
+        "controls",
+        "hud"
+      ],
+      "keywords": [
+        "ui",
+        "ux",
+        "microinteractions",
+        "transitions",
+        "toggle",
+        "confirm",
+        "magnetic",
+        "tabs",
+        "skeleton",
+        "progress",
+        "menu",
+        "search",
+        "tilt",
+        "heart",
+        "button",
+        "hud"
+      ],
+      "accounts": [
+        "waithowstudio"
+      ],
+      "sources": [
+        "DhIwKPMp4m1"
+      ],
+      "free_stack": true,
+      "path": "prompts/waithow-ui-micro-interactions.md"
     }
-  ]
+  ],
+  "updated": "2026-12-29"
 }

@@ -4,6 +4,7 @@ title: Game look words for city, jet, shooter and car scenes
 category: cinema
 branches: [cinema-prompts, gameplay-prompts]
 tags: [realistic, pbr, lighting, particles, city, aircraft, shooter, cars]
+keywords: [realistic, pbr, lighting, particles, clouds, wear, kitbash, city, jet, shooter, car, fog, fresnel, bloom]
 accounts: [adilet.fndr]
 sources: [DhZ-atpKWaC, Dha4nHfovpc, DhdgpgMxtRl, Dhdyt03KvQv]
 free_stack: true

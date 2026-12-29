@@ -4,6 +4,7 @@ title: Free tools and resources from @adilet.fndr
 category: tools
 branches: [tools-and-resources]
 tags: [github skills, open source, voice assistant, courses]
+keywords: [tools, skills, memory, voice, courses, opensource]
 accounts: [adilet.fndr]
 sources: [DhSwBWNCHHX, DeEiGKKIKqB, DeJr2zFIDFG, Dg9m87nIzAg, DhU0NFYETNn]
 free_stack: true

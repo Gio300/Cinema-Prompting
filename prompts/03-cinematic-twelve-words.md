@@ -4,6 +4,7 @@ title: Twelve cinematic look words
 category: cinema
 branches: [cinema-prompts]
 tags: [cinematic, lighting, materials]
+keywords: [cinematic, realistic, shadows, noise, normal, roughness, highpoly, ao, clearcoat, reflection, fog, blur, bloom, aces, lighting, materials]
 accounts: [pragmaticcoder.ai]
 sources: [Dhbq3LBhlUg]
 free_stack: true

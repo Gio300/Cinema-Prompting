@@ -4,6 +4,7 @@ title: Agent setup, memory, answer style, and usage limits
 category: frameworks
 branches: [framework-prompts]
 tags: [skills, memory, planning, review, answer first, context, limits]
+keywords: [agents, memory, skills, limits, planning, review, context]
 accounts: [adilet.fndr]
 sources: [DeEiGKKIKqB, DeJr2zFIDFG, DhSwBWNCHHX, DhU0NFYETNn, DhYcPrbEf6t]
 free_stack: true

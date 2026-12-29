@@ -4,6 +4,7 @@ title: Coded explainers from one folder
 category: cinema
 branches: [cinema-prompts, framework-prompts, creative-ux]
 tags: [explainer, script, code animation]
+keywords: [explainer, reels, script, voice, storyboard, animation, trailer]
 accounts: [speedy_devv]
 sources: [speedy reels]
 free_stack: true

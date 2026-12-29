@@ -4,6 +4,7 @@ title: Launch checks for cost, legal basics, and pre-launch prep
 category: frameworks
 branches: [framework-prompts]
 tags: [launch, cost, legal checklist, accessibility, security, competitors]
+keywords: [launch, legal, cost, security, accessibility, checklist]
 accounts: [adilet.fndr]
 sources: [Ddi5_OkoiDa, DdyqycEINNe, DeuAHM9oODw]
 free_stack: true

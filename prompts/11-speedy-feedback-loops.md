@@ -4,6 +4,7 @@ title: Feedback loops
 category: frameworks
 branches: [framework-prompts, gameplay-prompts, creative-ux]
 tags: [complaints, questions, feedback]
+keywords: [feedback, complaints, questions, quiz, iteration, analytics]
 accounts: [speedy_devv]
 sources: [speedy reels]
 free_stack: true

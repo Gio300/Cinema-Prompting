@@ -17,6 +17,17 @@ Anything that needed a paid service, paid API, paid plan, or that could not be c
 
 **Filter result:** 46 reels reviewed, top to bottom. **19 kept**, **27 dropped** as paid or not applicable (news, finance, security headlines, paid-plan products, hosted services, topics unrelated to prompting). The reel-by-reel list is in [sources.md](sources.md).
 
+## One-word lookup
+
+Any AI bot or tool can resolve a single word (for example `realistic`, `fog`, `pooling`, `cinematic`, `jump`, `magnetic`, or `storyboard`) directly into the matching engineering instruction and prompt files without scanning the whole repo:
+
+1. **Normalize the word:** lowercase, trim whitespace, and strip spaces, hyphens, and punctuation.
+2. **Check `keywords.json`:** look up `keywords[word]`; if missing, resolve `aliases[word]` to its canonical keyword.
+3. **Read `interpretation`:** treat that string as what the single word means as a concrete technical instruction.
+4. **Open only the listed files:** follow `prompts[].file` (jumping to `prompts[].anchor`) instead of reading unrelated files.
+5. **Fall back to `catalog.json`:** if no keyword or alias matches, search `catalog.json` across `tags`, `keywords`, `title`, and `id`.
+6. **Optional zero-dependency CLI:** run `node scripts/lookup.mjs <word>` (or `node scripts/lookup.mjs <word> --json`). Human-readable table: [KEYWORDS.md](KEYWORDS.md).
+
 ## How to use
 
 1. Pick the file that matches the job.
@@ -121,3 +132,9 @@ The 100-prompt file in that reel is comment-gated and was not received. The meth
 | [prompts/peek-engineer-npc-motion-blocks.md](prompts/peek-engineer-npc-motion-blocks.md) | Crowd and NPC animation: varied reactions, layered motion blocks, body-type stride scaling, active balance after impact | @peek.engineer reel DgSXyGAuYtE |
 
 The twelve paste-ready prompts in the @xv.council reel are comment-gated and were not received. The twelve words and their descriptions are kept. Claude in that reel is treated as any coding assistant.
+
+### Added from @waithowstudio (2026-12-29)
+
+- [prompts/waithow-desert-realism-twelve-words.md](prompts/waithow-desert-realism-twelve-words.md) — Twelve desert realism words (`DhYeoWMJ5kE`), adding **subsurface scattering**, **water caustics**, and **Fresnel rim light** (`cinema-prompts`, `gameplay-prompts`)
+- [prompts/waithow-storyboard-first-direction.md](prompts/waithow-storyboard-first-direction.md) — Storyboard-first one-prompt 3D direction and sentence-level revisions (`DhV9BgrpTFI`, rewritten model-agnostically; `cinema-prompts`, `framework-prompts`)
+- [prompts/waithow-ui-micro-interactions.md](prompts/waithow-ui-micro-interactions.md) — Ten high-craft UI micro-interactions in plain CSS/SVG/JS (`DhIwKPMp4m1`; `creative-ux`, `gameplay-prompts`)

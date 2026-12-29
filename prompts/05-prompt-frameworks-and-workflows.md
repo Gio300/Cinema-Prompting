@@ -4,6 +4,7 @@ title: Prompt frameworks and agent workflows
 category: frameworks
 branches: [framework-prompts]
 tags: [workflow, agents, loop]
+keywords: [workflow, frameworks, agents, audit, drift, playwright, codemode, buildloop, architecture]
 accounts: [pragmaticcoder.ai]
 sources: [several]
 free_stack: true

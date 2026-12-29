@@ -4,6 +4,7 @@ title: One-paste browser game build, AI playtest, and content from gameplay
 category: gameplay
 branches: [gameplay-prompts, framework-prompts, creative-ux]
 tags: [game build, three.js, playtest, recording, trailers, content plan]
+keywords: [playtest, threejs, recording, trailer, gameplay, buildloop]
 accounts: [adilet.fndr]
 sources: [Dg9NXseIY0g]
 free_stack: true
