@@ -4,6 +4,7 @@ title: Make-it-realistic method: a prompt pack, three words, then a self-check
 category: cinema
 branches: [cinema-prompts, gameplay-prompts, framework-prompts]
 tags: [realistic, prompt pack, self check, lighting, materials, browser game, three.js]
+keywords: [realistic, promptpack, selfcheck, lighting, materials, threejs, workflow]
 accounts: [al.ghaili.ai]
 sources: [DhfuXv_APpy]
 free_stack: true

@@ -4,6 +4,7 @@ title: Twelve space look words: from a flat coded space game to a film look
 category: cinema
 branches: [cinema-prompts, gameplay-prompts]
 tags: [space, cinematic, greebles, pbr, displacement, nebula, image-based lighting, atmosphere, shadow maps, plasma exhaust, gpu instancing, bloom, motion blur, color grade]
+keywords: [space, cinematic, realistic, greebles, pbr, displacement, nebula, ibl, atmosphere, shadows, plasma, instancing, bloom, blur, colorgrade]
 accounts: [xv.council]
 sources: [DhcADdhgt-P]
 free_stack: true

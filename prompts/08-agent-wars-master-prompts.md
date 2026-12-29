@@ -4,6 +4,7 @@ title: Master prompts for DELETE — Agent Wars
 category: masters
 branches: [cinema-prompts, gameplay-prompts]
 tags: [master prompt, agent wars, vr]
+keywords: [master, agentwars, vr, quest, minigames, cinematic, gameplay]
 accounts: [pragmaticcoder.ai]
 sources: [kept reels]
 free_stack: true

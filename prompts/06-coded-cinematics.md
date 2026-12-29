@@ -4,6 +4,7 @@ title: Coded cinematics
 category: cinema
 branches: [cinema-prompts]
 tags: [slow motion, zoom, coded shots]
+keywords: [cinematic, slowmo, zoom, physics, sketch, camera, trailer]
 accounts: [pragmaticcoder.ai]
 sources: [DhO3IlYB45N, DhOhGOXhWfa]
 free_stack: true
