@@ -36,3 +36,15 @@ Use prompts/04 (sprite stacking, scroll-reveal previews, visualize explainers, a
 - **AIVID:** use the self-check step (look at the result, name what looks wrong, fix it) on cinematic shots.
 - **ScrappyGames:** same three-word trigger on browser mini-games, picking only upgrades that fit that game.
 
+
+## Added from @xv.council and @peek.engineer (not sent)
+
+- **disco bot:** prompts/xv-council-space-twelve-words.md for space scenes. Name the twelve words instead of saying "make it look real", add them in order, screenshot after each.
+- **Meta VR:** prompts/xv-council-space-twelve-words.md with the cheaper options and a quality switch, then prompts/adilet-performance-twelve-words.md if the scene slows down. prompts/peek-engineer-npc-motion-blocks.md for crowds, with shared skeletons and limited physics on Quest.
+- **ScrappyGames:** prompts/peek-engineer-npc-motion-blocks.md for enemy and civilian crowds: layered motion blocks, varied reactions, active balance instead of instant ragdoll.
+- **AIVID:** prompts/xv-council-space-twelve-words.md for the look of space shots in trailers.
+
+## Update 2026-12-29 — @waithowstudio + One-Word Lookup
+
+- **New prompts:** `prompts/waithow-desert-realism-twelve-words.md` (adds subsurface scattering, water caustics, Fresnel rim light), `prompts/waithow-storyboard-first-direction.md` (lock a shot-by-shot storyboard before rendering + one-sentence director notes), and `prompts/waithow-ui-micro-interactions.md` (10 zero-dependency CSS/SVG/JS UI micro-interactions including Hold to Confirm, Tab Pill Glide, Origin-Aware Menu, Button to Progress, Skeleton Handoff).
+- **One-word lookup:** Use `keywords.json`, `KEYWORDS.md`, or `node scripts/lookup.mjs <word>` (e.g. `realistic`, `fog`, `pooling`, `cinematic`, `jump`, `magnetic`, `storyboard`) to get the exact engineering interpretation and only the matching prompt files without scanning the repo.

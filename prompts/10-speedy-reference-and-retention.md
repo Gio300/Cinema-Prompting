@@ -4,6 +4,7 @@ title: Reference inputs and retention rewrites
 category: frameworks
 branches: [framework-prompts]
 tags: [keyframes, transcript, retention]
+keywords: [retention, keyframes, transcript, pacing, hooks, script]
 accounts: [speedy_devv]
 sources: [speedy reels 12, 25]
 free_stack: true
