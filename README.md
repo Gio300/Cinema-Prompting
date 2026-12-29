@@ -113,3 +113,11 @@ Every prompt file now starts with YAML frontmatter (`id`, `title`, `category`, `
 
 The 100-prompt file in that reel is comment-gated and was not received. The method is kept, plus the three upgrades visible on screen. Claude in the reel is treated as any coding assistant.
 
+## Added from @xv.council and @peek.engineer
+
+| File | What it holds | Source |
+|---|---|---|
+| [prompts/xv-council-space-twelve-words.md](prompts/xv-council-space-twelve-words.md) | Twelve space look words: greebles, PBR materials, displacement, volumetric nebula, image-based lighting, atmosphere, shadow maps, plasma exhaust, GPU instancing, HDR bloom, motion blur, color grade | @xv.council reel DhcADdhgt-P |
+| [prompts/peek-engineer-npc-motion-blocks.md](prompts/peek-engineer-npc-motion-blocks.md) | Crowd and NPC animation: varied reactions, layered motion blocks, body-type stride scaling, active balance after impact | @peek.engineer reel DgSXyGAuYtE |
+
+The twelve paste-ready prompts in the @xv.council reel are comment-gated and were not received. The twelve words and their descriptions are kept. Claude in that reel is treated as any coding assistant.

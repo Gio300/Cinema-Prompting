@@ -519,6 +519,67 @@
       ],
       "free_stack": true,
       "path": "prompts/al-ghaili-make-it-realistic.md"
+    },
+    {
+      "id": "xv-council-space-twelve-words",
+      "title": "Twelve space look words: from a flat coded space game to a film look",
+      "category": "cinema",
+      "branches": [
+        "cinema-prompts",
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "space",
+        "cinematic",
+        "greebles",
+        "pbr",
+        "displacement",
+        "nebula",
+        "image-based lighting",
+        "atmosphere",
+        "shadow maps",
+        "plasma exhaust",
+        "gpu instancing",
+        "bloom",
+        "motion blur",
+        "color grade"
+      ],
+      "accounts": [
+        "xv.council"
+      ],
+      "sources": [
+        "DhcADdhgt-P"
+      ],
+      "free_stack": true,
+      "path": "prompts/xv-council-space-twelve-words.md"
+    },
+    {
+      "id": "peek-engineer-npc-motion-blocks",
+      "title": "Crowd and NPC animation: modular motion blocks, body-type scaling, active balance",
+      "category": "gameplay",
+      "branches": [
+        "gameplay-prompts"
+      ],
+      "tags": [
+        "npc",
+        "crowd",
+        "animation",
+        "motion blocks",
+        "animation layers",
+        "retargeting",
+        "stride scaling",
+        "ragdoll",
+        "active balance",
+        "reactions"
+      ],
+      "accounts": [
+        "peek.engineer"
+      ],
+      "sources": [
+        "DgSXyGAuYtE"
+      ],
+      "free_stack": true,
+      "path": "prompts/peek-engineer-npc-motion-blocks.md"
     }
   ]
 }

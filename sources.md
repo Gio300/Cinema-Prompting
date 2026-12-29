@@ -160,3 +160,16 @@ Reviewed from the caption, on-screen text and frames. Whisper found almost no sp
 | 1 | DhfuXv_APpy | **al.ghaili.ai** | Drop a 100-prompt file, type "make it realistic", the assistant picks upgrades, builds them, checks its own work and fixes what looks wrong | kept (method and visible upgrades 1, 37 and 40; the gated file of 100 was not received) | prompts/al-ghaili-make-it-realistic.md |
 
 Totals for this reel: 1 item. 1 kept, 0 dropped.
+
+# Source index — @xv.council and @peek.engineer
+
+Johnny sent reel DhcADdhgt-P on 2026-12-29 and added reel DgSXyGAuYtE in the same run. They are from **@xv.council** and **@peek.engineer**.
+
+Reviewed from the caption, on-screen text, frames and a Whisper transcript of the speech. Both reels are single videos, not carousels, and neither is marked as part of a numbered series. The twelve paste-ready prompts in the @xv.council reel are comment-gated ("Comment BUILD"). They were not received. Kept: the twelve words and their on-screen descriptions.
+
+| # | Reel | Account | Topic | Status | Where used |
+|---|---|---|---|---|---|
+| 1 | DhcADdhgt-P | **xv.council** | Flat coded space game, "make it look real" won't help, twelve named look words added one at a time | kept (twelve words and descriptions; the gated twelve prompts were not received; Claude treated as any coding assistant) | prompts/xv-council-space-twelve-words.md |
+| 2 | DgSXyGAuYtE | **peek.engineer** | GTA 6 crowd animation: varied reactions, bone curves, modular motion blocks, body-type scaling, active balance | kept (techniques turned into a Three.js prompt; no tools named, nothing paid) | prompts/peek-engineer-npc-motion-blocks.md |
+
+Totals for these reels: 2 items. 2 kept, 0 dropped.
