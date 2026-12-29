@@ -4,6 +4,7 @@ title: Prompting words by category
 category: index
 branches: [gameplay-prompts, creative-ux]
 tags: [vocabulary, categories]
+keywords: [vocabulary, categories, cinematic, gameplay, ui, controls, shaders, physics, audio, architecture, performance, realistic]
 accounts: [pragmaticcoder.ai, speedy_devv]
 sources: [kept reels]
 free_stack: true
@@ -89,3 +90,11 @@ procedural instancing · PBR textures · planar reflections · emissive bloom ·
 ```
 Upgrade the scene with procedural instancing, PBR textures, planar reflections, emissive bloom, volumetric light and color grading. For flight scenes add procedural mountains, atmospheric scattering, volumetric clouds, GPU particles and motion blur. For vehicles add kitbashing, edge wear, fresnel reflections and HDR lighting. Three.js, GLSL and Blender only.
 ```
+
+## Desert realism & UI micro-interactions (added from @waithowstudio)
+
+**New realism words (`DhYeoWMJ5kE`):** subsurface scattering · water caustics · Fresnel rim light (plus rust-vs-chrome roughness split and soft directional grounding shadows)
+
+**UI micro-interactions (`DhIwKPMp4m1`):** toggle squash · hold to confirm · magnetic button · tab pill glide · skeleton handoff · button to progress · origin-aware menu · search expand · velocity tilt · liquid heart
+
+**Director workflow (`DhV9BgrpTFI`):** shot-by-shot storyboard lock before rendering · sentence-level revisions (tighter orbit, bigger headlines, sharper contrast, moody obsidian dark)

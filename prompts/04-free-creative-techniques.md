@@ -4,6 +4,7 @@ title: Free creative techniques
 category: creative-ux
 branches: [creative-ux]
 tags: [sprites, previews, explainers]
+keywords: [creative, sprites, scroll, explainer, trailer, antialgorithm, previews]
 accounts: [pragmaticcoder.ai]
 sources: [DhBeKCZP8ZS]
 free_stack: true

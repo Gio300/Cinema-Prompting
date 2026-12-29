@@ -4,6 +4,7 @@ title: One line to a coded reel
 category: cinema
 branches: [cinema-prompts, creative-ux, framework-prompts]
 tags: [reels, skill folder, script, voice, captions, self check, code animation]
+keywords: [reels, skill, script, voice, captions, selfcheck, explainer]
 accounts: [adilet.fndr]
 sources: [De4byPBoLWT, De6BhOXo0s3, De6cx6MRxbZ, De8yh94R0SZ, De9RuthIkyL, De_3hwXIBYi, DfKEQRUoIyd, Dg7KSA8IES4]
 free_stack: true
