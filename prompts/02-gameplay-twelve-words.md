@@ -4,6 +4,7 @@ title: Twelve gameplay words
 category: gameplay
 branches: [gameplay-prompts]
 tags: [gameplay, motion, physics, controls]
+keywords: [gameplay, jump, grass, anisotropic, shadows, motion, footlock, ik, warping, impulse, magnus, targeting, cloth, camera, physics, controls]
 accounts: [pragmaticcoder.ai]
 sources: [DheB-GGBhAv]
 free_stack: true

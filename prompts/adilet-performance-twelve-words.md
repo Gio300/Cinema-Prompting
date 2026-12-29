@@ -4,6 +4,7 @@ title: Twelve performance words for a lagging 3D game
 category: gameplay
 branches: [gameplay-prompts, cinema-prompts]
 tags: [performance, fps, lag, culling, lod, three.js, quest]
+keywords: [performance, lag, fps, culling, batching, lod, impostors, baking, pooling, quantization, trimsheets, treeshaking, audio, procedural, quest]
 accounts: [miftahul_islam_efaz]
 sources: [DhfQSeLOUiq]
 free_stack: true

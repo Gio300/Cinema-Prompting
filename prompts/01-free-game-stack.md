@@ -4,6 +4,7 @@ title: The free open-source game stack
 category: gameplay
 branches: [gameplay-prompts, tools-and-resources]
 tags: [game stack, open source, build loop]
+keywords: [stack, opensource, threejs, webgl, physics, buildloop, tools]
 accounts: [pragmaticcoder.ai]
 sources: [DhejM7UOCcK]
 free_stack: true

@@ -4,6 +4,7 @@ title: Crowd and NPC animation: modular motion blocks, body-type scaling, active
 category: gameplay
 branches: [gameplay-prompts]
 tags: [npc, crowd, animation, motion blocks, animation layers, retargeting, stride scaling, ragdoll, active balance, reactions]
+keywords: [npc, crowd, animation, jump, motion, retargeting, ragdoll, balance, reactions]
 accounts: [peek.engineer]
 sources: [DgSXyGAuYtE]
 free_stack: true
